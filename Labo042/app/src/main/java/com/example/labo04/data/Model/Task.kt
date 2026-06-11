@@ -1,0 +1,16 @@
+package com.example.labo04.data.Model
+
+import java.util.Date
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+//Model/Task.kt
+@Entity(tableName = "tasks")
+data class Task (
+    @PrimaryKey(autoGenerate = true)
+    val id: Int = 0,
+    val title: String,
+    val description: String,
+    val endDate: Date = Date(),
+    val isCompleted: Boolean = false
+)
